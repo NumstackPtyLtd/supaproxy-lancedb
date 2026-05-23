@@ -1,6 +1,6 @@
 {
   "name": "@supaproxy/lancedb",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "LanceDB vector store adapter for SupaProxy: embedded vector search, per-workspace isolation",
   "type": "module",
   "main": "dist/index.js",
